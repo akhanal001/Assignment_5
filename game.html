@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- 
+    Name: Ashish Khanal
+    CSC 371
+    Date: 10/3/2025
+    Assiginment 05
+    Description: This is a simple rock paper scissors game where the user can play against the computer.
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <!-- Player section  -->
+        <section id="Player">
+            <h2> Make your choice: </h2>
+            <div class="Userchoice">
+
+                <button class="Userchoice" id="rock">
+                    <img src="img/rock.PNG" alt="rock">
+
+                </button>
+                <button class="Userchoice" id="paper">
+                    <img src="img/paper.PNG" alt="paper">
+                </button>
+
+                <button class="Userchoice" id="scissors">
+                    <img src="img/scissors.PNG" alt="scissors">
+                </button>
+            </div>
+        </section>
+
+        <!-- computer section  -->
+        <section id="computer">
+            <h2>Computer Throw </h2>
+            <div class="computerchoice">
+                <img id="computer-defult" src="img/question-mark.PNG" alt="question-mark">
+            </div>
+        </section>
+
+        <!-- Result section  -->
+        <section id="Result">
+            <div class="result">
+    
+                <button id="reset">Play again</button>
+            </div>
+            <h2>Result: </h2>
+            <h2 id="result-text" ></h2>
+        </section>
+
+    </main>
+</body>
+
+</html>
